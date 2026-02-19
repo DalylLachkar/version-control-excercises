@@ -1,2 +1,8 @@
 
+
 B) Submit report.
+IMPORTANT: to resolve conflict, i only deleted the conflict markers above submit report, in this line (where IMPORTANT is), and above submit expenses.
+A) Write report.
+B) Submit final version.
+C) Submit expenses.
+
