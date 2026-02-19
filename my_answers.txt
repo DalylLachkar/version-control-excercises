@@ -1,1 +1,3 @@
 Hello, this is my notepad file made on my own laptop
+
+Exercise 5, step 3: Open the my_answers.txt file on your local machine and add some other data there (don't forget to save the text file!).
