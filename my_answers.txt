@@ -1,1 +1,2 @@
 Hello, this is my notepad file made on my own laptop
+Exercise 5, step 1: head to GitHub, open the my_answers.txt file, click on the pencil icon and add a few lines
